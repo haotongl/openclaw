@@ -76,6 +76,9 @@ USER.md
 # local tooling
 .serena/
 
+# OpenClaw local env (secrets)
+.env.openclaw
+
 # Agent credentials and memory (NEVER COMMIT)
 /memory/
 .agent/*.json
