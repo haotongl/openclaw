@@ -2,6 +2,7 @@ node_modules
 **/node_modules/
 .env
 .env.verity
+.env.craft
 docker-compose.extra.yml
 dist
 pnpm-lock.yaml
